@@ -1,2 +1,2 @@
-TropSpace|2|TropSpace-2.exe|14397952|6e124d5b2b18fce6cd273817e33f52fb06e430c8db10be6da9e5c7dd2024168e|week numbers in the calendar
-TropHub|2|TropHub-2.exe|4100096|0470ff26117364f7a2f3a7869e03034ba39f0efb9d6a6b94f827db49237e017f|updates tell you what changed
+TropSpace|3|TropSpace-3.exe|14398464|88ba73fa70bb0c917b60f7d5df657c02461f72ac09714fc7b246d2bdf6deade1|updates show up right away
+TropHub|3|TropHub-3.exe|4100608|8d58425a8de6ef7f46ab0bb6ed8d124a6646ddecaa910d862c2689ee870f3d54|updates show up right away
