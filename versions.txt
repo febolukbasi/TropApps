@@ -1,2 +1,2 @@
-TropSpace|1|TropSpace-1.exe|14396928|8299ca8fac2c02d0d0dbd726e9eafae3b6c9d51743e3179c24789b279b31123f|Panic key, colour picker, YouTube and the update button
-TropHub|1|TropHub-1.exe|4099584|ec1aa2b5ec1d96bc506b5ea764417654a25ea4eddd32ec62cc4e0250795d4fbf|Update button
+TropSpace|2|TropSpace-2.exe|14397952|6e124d5b2b18fce6cd273817e33f52fb06e430c8db10be6da9e5c7dd2024168e|week numbers in the calendar
+TropHub|2|TropHub-2.exe|4100096|0470ff26117364f7a2f3a7869e03034ba39f0efb9d6a6b94f827db49237e017f|updates tell you what changed
